@@ -21,7 +21,7 @@ BUILD="$(git rev-list --count HEAD 2>/dev/null || echo 1).$(date +%y%m%d%H%M)"
 
 # Socle et modules communs : copies reprises à chaque build.
 [ -f "$TOOLS/DESIGN/Socle/swift/Socle.swift" ] && cp "$TOOLS/DESIGN/Socle/swift/Socle.swift" "$TOOLS/DESIGN/Socle/swift/WindowPresent.swift" App/
-[ -f "$TOOLS/MAC/_tools/shared/Updater.swift" ] && cp "$TOOLS/MAC/_tools/shared/Updater.swift" "$TOOLS/MAC/_tools/shared/UpdaterView.swift" App/
+[ -f "/Volumes/OWC 6To/TAF/DEV/_TOOLS/shared/Updater.swift" ] && cp "/Volumes/OWC 6To/TAF/DEV/_TOOLS/shared/Updater.swift" "/Volumes/OWC 6To/TAF/DEV/_TOOLS/shared/UpdaterView.swift" App/
 
 [ -f assets/mSILENCE.icns ] || { echo "icône absente : swift scripts/make_icon.swift puis iconutil" >&2; exit 1; }
 
