@@ -31,6 +31,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let updates = UpdateEngine.shared
         updates.configure(repo: "mSILENCE", lang: { Bundle.main.preferredLocalizations.first ?? "en" })
         updates.autoCheck = { UserDefaults.standard.object(forKey: "autoUpdate") as? Bool ?? true }
+        updates.autoInstall = { UserDefaults.standard.object(forKey: "autoUpdate") as? Bool ?? true }
+        updates.canInstall = { !NSApp.isActive }   // pas de relance pendant qu'on se sert de l'appli
         updates.start()
         updates.installAppMenuItem()
     }
