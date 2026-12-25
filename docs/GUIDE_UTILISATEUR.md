@@ -42,7 +42,7 @@ Une ligne par application : dernière destination, nombre de connexions, nombre 
 ![Réglages](img/settings-fr.png)
 
 - **Désactiver le filtre réseau** arrête le filtrage ; l'extension reste installée.
-- **Installer automatiquement les mises à jour** : cochée, l'appli cherche une nouvelle version au plus une fois par jour et vous propose de l'installer.
+- **Installer automatiquement les mises à jour** : cochée, l'appli cherche une nouvelle version au plus une fois par jour. Quand elle n'est pas au premier plan, elle l'installe toute seule et se relance sans prendre le focus ; si vous êtes en train de vous en servir, elle vous la propose.
 - **Rechercher les mises à jour…** est aussi dans le menu de l'appli.
 
 L'interface existe en français, anglais, espagnol et italien, selon la langue du système.

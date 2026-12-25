@@ -42,7 +42,7 @@ One row per application: latest destination, number of connections, number cut. 
 ![Settings](img/settings-en.png)
 
 - **Turn the network filter off** stops filtering; the extension stays installed.
-- **Install updates automatically**: when checked, the app looks for a new version at most once a day and offers to install it.
+- **Install updates automatically**: when checked, the app looks for a new version at most once a day. When it is not in the foreground, it installs it and relaunches without taking focus; if you are using it, it offers it to you.
 - **Check for Updates…** is also in the app menu.
 
 The interface is available in French, English, Spanish and Italian, following the system language.

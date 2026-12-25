@@ -88,7 +88,7 @@ d.add(title(("Réglages", "Settings"), ("Filtre et mises à jour", "Filter and u
       shot("settings", ("L'écran Réglages.", "The Settings screen."), width="80%") +
       table((["Réglage", "Effet"], ["Setting", "Effect"]),
             [(["Désactiver le filtre réseau", "Arrête le filtrage. L'extension reste installée."], ["Turn the network filter off", "Stops filtering. The extension stays installed."]),
-             (["Installer automatiquement les mises à jour", "Cochée, l'appli cherche une nouvelle version au plus une fois par jour et vous propose de l'installer."], ["Install updates automatically", "When checked, the app looks for a new version at most once a day and offers to install it."]),
+             (["Installer automatiquement les mises à jour", "Cochée : recherche au plus une fois par jour. Hors premier plan, l'appli installe et se relance sans prendre le focus ; sinon elle propose."], ["Install updates automatically", "When checked: looks at most once a day. In the background, installs and relaunches without taking focus; otherwise offers it."]),
              (["Rechercher les mises à jour…", "Recherche immédiate, aussi dans le menu de l'appli."], ["Check for Updates…", "Checks right away; also in the app menu."])]),
       ("Réglages", "Settings"))
 
